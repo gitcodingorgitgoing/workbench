@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Workbench</title><meta name="claude:search" content="A workbench for Markdown notes. One note lies in the middle, with three stone tools beside it: a glass to read, a tag to write and an arrow to place it in a folder. Loose notes wait in a tray, the vault hangs on a wall, and old versions can be put back. Chipped obsidian look with Night, Slate and Cave themes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https: http: data: blob:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="/*FAVICON*/"><style>/*STYLE*/</style></head>
+<body data-tool="glass" data-view="piece" data-theme="night">
+<svg id="stone" aria-hidden="true" preserveAspectRatio="xMidYMid slice"></svg>
+<svg hidden style="display:none"><!--ICONS--></svg>
+<div id="bench">
+  <nav id="rack" aria-label="Tools">
+    <button type="button" class="tool" data-tool="glass" title="The glass: read. Press 1, or Alt+1 while writing"><svg class="art" aria-hidden="true"><use href="#i-glass"/></svg><b>Read</b></button>
+    <button type="button" class="tool" data-tool="tag" title="The tag: write. Press 2"><svg class="art" aria-hidden="true"><use href="#i-tag"/></svg><b>Write</b></button>
+    <button type="button" class="tool" data-tool="arrow" title="The arrow: place this note in a folder. Press 3"><svg class="art" aria-hidden="true"><use href="#i-arrow"/></svg><b>Place</b></button>
+  </nav>
+  <main>
+    <header><button type="button" id="back" class="small" title="Back to the note you came from (Alt+Left)" hidden><svg class="mark" aria-hidden="true"><use href="#m-back"/></svg></button>
+      <input id="name" aria-label="Name of this note" readonly spellcheck="false" autocomplete="off"><span id="where"></span><span id="state" role="status"></span></header>
+    <div id="slab"><svg id="edge" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <div id="hollow">
+        <article id="page"></article>
+        <div id="nothing"><svg class="art" aria-hidden="true"><use href="#i-mascot"/></svg><p>Nothing on the bench.</p><div><button type="button" class="btn go" data-new>New note</button><button type="button" class="btn" data-wall>Take one from the wall</button></div><small>Or drop a .md file anywhere.</small></div>
+        <section id="wall" hidden aria-label="The wall: your vault">
+          <aside id="carry" draggable="true"><label>Name <input id="newname" spellcheck="false" autocomplete="off"></label><div id="mini" aria-hidden="true"></div><small>Drag this onto a folder, or press Place here.</small></aside>
+          <div id="board">
+            <div id="seekrow"><input id="seek" type="search" placeholder="Type to find a folder, a note, a #tag or words" aria-label="Find on the wall" autocomplete="off" spellcheck="false"><button type="button" class="btn" id="wallback">Back to the note</button></div>
+            <div id="crumbrow"><div id="crumbs"></div><span id="placeonly"><input id="foldername" hidden placeholder="Folder name, then Enter" aria-label="New folder name"><button type="button" class="btn" id="makefolder">New folder</button><button type="button" class="btn go" id="here">Place here</button></span></div>
+            <p id="wallnews" role="status"></p><div id="hung"></div>
+          </div>
+        </section>
+        <section id="taken" hidden aria-labelledby="takentitle"><h2 id="takentitle"></h2><p id="same"></p><div class="two"><div><h3>Already there</h3><div id="theirs" class="sheet"></div></div><div><h3>Yours</h3><div id="yours" class="sheet"></div></div></div>
+          <div class="answers"><button type="button" class="btn go" id="both">Keep both</button><button type="button" class="btn" id="swap">Replace it, and keep the old one in Old versions</button><button type="button" class="btn" id="neither">Go back</button></div></section>
+        <section id="old" hidden aria-labelledby="oldtitle"><div class="oldtop"><h2 id="oldtitle">Old versions</h2><button type="button" class="btn" id="oldback">Back to the note</button></div><p id="floornews"></p><ul id="floor"></ul></section>
+      </div>
+    </div>
+    <p id="news" role="status"></p>
+  </main>
+  <nav id="shelf" aria-label="Vault">
+    <button type="button" id="chest" class="tool" title="The wall: everything in your vault. Press / or Ctrl+K"><svg class="art" aria-hidden="true"><use href="#i-vault"/></svg><b>Wall</b></button>
+    <span class="gap"></span>
+    <button type="button" id="flakes" class="low" title="Everything that was changed, replaced or thrown away (Alt+O)"><svg class="mark" aria-hidden="true"><use href="#m-flake"/></svg><span>Old versions</span></button>
+    <button type="button" id="gear" class="low" title="Theme, text size and vault"><svg class="mark" aria-hidden="true"><use href="#m-settings"/></svg><span>Settings</span></button>
+  </nav>
+  <footer id="tray" aria-label="Tray: loose notes"><button type="button" id="new" class="tagnew" title="New note (Alt+N)">New note</button><ul id="tags"></ul><p id="traynone">The tray is empty. Notes without a home wait here.</p></footer>
+</div>
+<div id="menu" hidden><h2>Settings</h2><fieldset><legend>Theme</legend><label><input type="radio" name="theme" value="night"><i data-theme="night"></i>Night</label><label><input type="radio" name="theme" value="slate"><i data-theme="slate"></i>Slate</label><label><input type="radio" name="theme" value="cave"><i data-theme="cave"></i>Cave</label></fieldset>
+  <label class="line">Text size <input type="range" id="size" min="14" max="24" step="1"></label><label class="line">Load pictures from the web <input type="checkbox" id="web"></label>
+  <p>Vault: <strong id="vaultname"></strong></p><div class="answers"><button type="button" class="btn" data-open-vault>Open a vault</button><button type="button" class="btn" id="practiceon">Practice notes</button><button type="button" class="btn" id="second">Second bench</button></div>
+  <small>The first time you save or start a note in a vault, the bench makes a hidden <code>.workbench</code> folder there for loose notes and old versions.</small></div>
+<div id="again" hidden><div><svg class="art" aria-hidden="true"><use href="#i-mascot"/></svg><p>Your bench is as you left it.</p><button type="button" class="btn go" id="againyes">Open <span id="againname"></span></button><button type="button" class="btn" id="againno">Practice notes</button></div></div>
+<script>/*MARKED*/</script><script>/*PURIFY*/</script><script>"use strict";/*APP*/</script></body></html>

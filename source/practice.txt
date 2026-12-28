@@ -1,0 +1,110 @@
+@@ .workbench/loose/Soup for Sunday.md
+# Soup for Sunday
+
+- [x] Leeks and potatoes
+- [ ] Good stock
+- [ ] Bread, if [[Bread, third try]] works out
+
+#cooking
+@@ .workbench/loose/Ideas.md
+# Ideas
+
+- A shelf for the hallway, from the old oak boards
+- Swap tomato seeds with the neighbors
+- Read [[The bridge]] again before writing about it
+
+#ideas
+@@ .workbench/loose/Under the light.md
+# Under the light
+
+This note is **the piece**. There is only one on the bench at a time, and it never moves. You change what is in your hand.
+
+## Pick up a tool
+
+- [ ] **Read** is the glass. You can click and scroll, and nothing can happen to your words.
+- [ ] **Write** is the tag. Pick it up, then click any line and type. It saves by itself.
+- [ ] **Place** is the arrow. It hangs this note in a folder of your vault.
+
+> [!tip] Try it now
+> Pick up the tag and tick a box above. Then pick up the glass again. The page stays where it was.
+
+## Around the bench
+
+The **tray** below holds loose notes, the ones without a home yet. The **wall** is your vault. Links come off the wall too: look at [[Sleep and memory]], then go back.
+
+Nothing is ever lost here. Whatever you change, replace or throw away is kept in **Old versions** first.
+
+#start-here
+@@ Health/Sleep and memory.md
+---
+tags: [sleep, health]
+---
+# Sleep and memory
+
+Notes from the talk on why sleep matters.
+
+- Deep sleep moves the day into ==long-term memory==
+- A short nap helps, a long one can leave you groggy
+
+> [!warning] For me
+> No screen in the last half hour. It works, and I still forget.
+
+| Part of the night | What it does |
+|---|---|
+| Early | Deep sleep, facts |
+| Late | Dreams, skills |
+
+Next: [[Morning light]]
+@@ Health/Morning light.md
+# Morning light
+
+Ten minutes outside before coffee. Cloudy days count too.
+
+#health #habits
+@@ Cooking/Bread, third try.md
+# Bread, third try
+
+More water this time, and a longer rest.
+
+1. 500 g flour, 380 g water
+2. Rest for 40 minutes
+3. Fold four times, once every half hour
+
+#cooking
+@@ Reading/The bridge.md
+# The bridge
+
+A bridge is only finished when somebody trusts it.
+
+> The second half is better than the first. Start there next time.
+
+#reading
+@@ Reading/Books to finish.md
+# Books to finish
+
+- [ ] The one about rivers
+- [ ] The one about stone tools
+
+#reading
+@@ Projects/Shelf/Ideas.md
+# Ideas
+
+- Hallway shelf, 90 cm wide
+- Oil, not varnish
+- Ask about the brackets
+
+#shelf
+@@ Garden/Spring list.md
+# Spring list
+
+- [ ] Compost
+- [ ] Tomato seeds
+- [ ] Fix the water barrel
+
+#garden
+@@ Projects/Trip/Packing.md
+# Packing
+
+Light. One bag.
+
+#trip
